@@ -1,7 +1,7 @@
 {
- "versionCode": 16,
- "versionName": "3.1",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.1/TicketWatch-3.1.apk",
- "sha256": "ff951d7fbeb0caf2155048fea8572a5c0c55398c2df3301ca4d26647952f0755",
- "notes": "Unticking a kind under Near you now removes those events right away, and each game shows why it's on your list with one-tap ways to stop seeing things like it."
+ "versionCode": 17,
+ "versionName": "3.2",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.2/TicketWatch-3.2.apk",
+ "sha256": "953b21b40ab17f3f3c2bca6d383ba353ba5c0527e9e4e568a2069e3b244d90ec",
+ "notes": "Stop following everything near me (and any unfollow) now removes those games right away."
 }
