@@ -1,7 +1,7 @@
 {
- "versionCode": 15,
- "versionName": "3.0",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.0/TicketWatch-3.0.apk",
- "sha256": "c2f61863a6aabae18cb76344f50a4f8cc88d9eac54529dd4b8b370ac0c5c188c",
- "notes": "Search that forgives typos across your games, artists, teams, genres and cities, plus sorting and filters on your games list."
+ "versionCode": 16,
+ "versionName": "3.1",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.1/TicketWatch-3.1.apk",
+ "sha256": "ff951d7fbeb0caf2155048fea8572a5c0c55398c2df3301ca4d26647952f0755",
+ "notes": "Unticking a kind under Near you now removes those events right away, and each game shows why it's on your list with one-tap ways to stop seeing things like it."
 }
