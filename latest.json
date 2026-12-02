@@ -1,7 +1,7 @@
 {
- "versionCode": 29,
- "versionName": "4.4",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.4/TicketWatch-4.4.apk",
- "sha256": "a870061a2dc62b75ff824f89a0a789c4b5297bb9b9757476fbfc19fa0e660f75",
- "notes": "Cleaner game screen with three tabs: Overview, Seats, More. One seat map: prices in colour, your seats in gold; tap a section to see its prices and add it; pinch to zoom; picks save as you go. New: alert inbox (the bell on Games), deal badges (how a price compares with what that section usually goes for), a price chart, and a quick setup for new users. Smaller app."
+ "versionCode": 30,
+ "versionName": "4.5",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.5/TicketWatch-4.5.apk",
+ "sha256": "62a10702688b415942c9e6345d9d654340050f5dbcb70f2a2beb90aba68c1f92",
+ "notes": "Follow venues: find an arena, stadium or theater in search (or tap Follow on any game's More tab) to see everything there, and pick which kinds of events you want."
 }
