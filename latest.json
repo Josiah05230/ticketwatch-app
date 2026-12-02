@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "4.7",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.7/TicketWatch-4.7.apk",
- "sha256": "67891ee344900ea72509531ba479a7129d493980812cd178ab1fafc053720ce0",
- "notes": "Seat maps now come from each venue's real seat list, so sections and rows match exactly. New maps show up the next time you open a game."
+ "versionCode": 33,
+ "versionName": "4.8",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.8/TicketWatch-4.8.apk",
+ "sha256": "7985902982c9ef5824f1c8d235b610fb567d4dd402a0c8b6cf6c8329b9a12e1a",
+ "notes": "Seat maps open instantly from your phone and update themselves right away when a newer one is published."
 }
