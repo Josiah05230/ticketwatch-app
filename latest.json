@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "2.4",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.4/TicketWatch-2.4.apk",
- "sha256": "0bb1733720e98a18a63d2f7a5a6bd99cea961c616821e04d9b0d1b8705b9915d",
- "notes": "Browse concerts, sports, comedy and theater by genre or league and find artists you can't name; follow a whole genre or league; follow everything near you."
+ "versionCode": 10,
+ "versionName": "2.5",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.5/TicketWatch-2.5.apk",
+ "sha256": "7dac7865c731f209f5842d1e76d5c234116b0b4b231b9d0063f435ee98f8d803",
+ "notes": "Not interested and Mute buttons on alerts, hide games, artists or venues, once-a-day alerts, and Near me or Anywhere for each artist or team you follow."
 }
