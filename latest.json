@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "2.3",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.3/TicketWatch-2.3.apk",
- "sha256": "e3921237ee49363fbe485ee80fa7af51e96e482860cd238b15a616afe911c03e",
- "notes": "Fixes 'no seat map' on games saved by older versions, and explains venues that have no seat map."
+ "versionCode": 9,
+ "versionName": "2.4",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.4/TicketWatch-2.4.apk",
+ "sha256": "0bb1733720e98a18a63d2f7a5a6bd99cea961c616821e04d9b0d1b8705b9915d",
+ "notes": "Browse concerts, sports, comedy and theater by genre or league and find artists you can't name; follow a whole genre or league; follow everything near you."
 }
