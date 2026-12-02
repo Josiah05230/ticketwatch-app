@@ -1,7 +1,7 @@
 {
- "versionCode": 27,
- "versionName": "4.2",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.2/TicketWatch-4.2.apk",
- "sha256": "14df9c79334d409df729a047eea6162fc134767f2e5c9e76c88ec5a064217cab",
- "notes": "Alerts made simple: your defaults live in Settings. Save a setup with a name (like Must go) and pick it for any follow or game, or tune one as Custom."
+ "versionCode": 28,
+ "versionName": "4.3",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.3/TicketWatch-4.3.apk",
+ "sha256": "1f0a6facfb9b2c6ce381f46252c1a4e0315e0aaebc8c0e3b76fe12128dc4d717",
+ "notes": "Seat maps are now built once per venue on our side, checked, and downloaded by the app: sections match the numbers printed on the map. New row picker: tap rows on and off or drag across them, each row shows its cheapest price, and prices can differ by rows. Cleaner screens."
 }
