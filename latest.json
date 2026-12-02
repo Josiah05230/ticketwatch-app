@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "versionName": "2.1",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.1/TicketWatch-2.1.apk",
- "sha256": "7fe70c307e99a6d071ac129f631d74e0af60e7bbae482f5b691739a911151fbd",
- "notes": "Follow any team or artist, seat maps for every venue, a cleaner layout, quiet hours, and updates from inside the app."
+ "versionCode": 7,
+ "versionName": "2.2",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.2/TicketWatch-2.2.apk",
+ "sha256": "c10d835e1649ae33c9fd4ff28b70118dcf9559119466b22f2423bd4bb0ca8d41",
+ "notes": "Buy or wait leanings, per-game group size, budget, seats and how much you want to go, I bought tickets with a game-day reminder, and an alert when a game turns to leaning buy."
 }
