@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "2.5",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.5/TicketWatch-2.5.apk",
- "sha256": "7dac7865c731f209f5842d1e76d5c234116b0b4b231b9d0063f435ee98f8d803",
- "notes": "Not interested and Mute buttons on alerts, hide games, artists or venues, once-a-day alerts, and Near me or Anywhere for each artist or team you follow."
+ "versionCode": 11,
+ "versionName": "2.6",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.6/TicketWatch-2.6.apk",
+ "sha256": "a32b3e869a0f7230c5260d7172ebf5e4d5f5e7983e09517db1a4233b922f53cf",
+ "notes": "Every game shows its city and state (and country outside the US), and how far it is from you."
 }
