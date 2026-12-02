@@ -1,7 +1,7 @@
 {
- "versionCode": 24,
- "versionName": "3.9",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.9/TicketWatch-3.9.apk",
- "sha256": "55cad7eed44c322d93fad6577005eea5315b34fc9ec1fff9a0d1a0a0a7b262f4",
- "notes": "Seat maps: rows now follow each section's real rows (straight along the ice, court or stage, round corners too), front rows count, cleaner section outlines, more sections found on mixed-colour maps. Row picker shows row letters and which row is the front. Overnight alerts: no more pile-ups. A section flipping sold out and back cancels out, held alerts are re-checked against your settings when sent, at most one alert per section every 6 hours."
+ "versionCode": 25,
+ "versionName": "4.0",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.0/TicketWatch-4.0.apk",
+ "sha256": "83e36a56b12a13fc088031101bb981e6e157d6df762f419053f0eb3bd65f4120",
+ "notes": "Price tiers: give rows in a section their own price (front rows up to $60, the rest $40), see what those seats go for now and lately, copy to all your sections. Seat maps: every section is the one whose number is printed on it (checked on 16 venues, all match), sections the map draws oddly now show up. Section alerts (running low, sold out, back) only for seats within your price."
 }
