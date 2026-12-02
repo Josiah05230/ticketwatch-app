@@ -1,7 +1,7 @@
 {
- "versionCode": 23,
- "versionName": "3.8",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.8/TicketWatch-3.8.apk",
- "sha256": "b05a56aad9a030197f1d60f432ce3c796089e6af3eb7bac7ad7dd7e5b30f2e5a",
- "notes": "Seat maps built by older versions (like Scheels Arena's blobs) are rebuilt with real section shapes. Pick seats per venue from any follow: Following > tap the follow > Seats."
+ "versionCode": 24,
+ "versionName": "3.9",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.9/TicketWatch-3.9.apk",
+ "sha256": "55cad7eed44c322d93fad6577005eea5315b34fc9ec1fff9a0d1a0a0a7b262f4",
+ "notes": "Seat maps: rows now follow each section's real rows (straight along the ice, court or stage, round corners too), front rows count, cleaner section outlines, more sections found on mixed-colour maps. Row picker shows row letters and which row is the front. Overnight alerts: no more pile-ups. A section flipping sold out and back cancels out, held alerts are re-checked against your settings when sent, at most one alert per section every 6 hours."
 }
