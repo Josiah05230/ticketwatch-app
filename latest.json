@@ -1,7 +1,7 @@
 {
- "versionCode": 17,
- "versionName": "3.2",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.2/TicketWatch-3.2.apk",
- "sha256": "953b21b40ab17f3f3c2bca6d383ba353ba5c0527e9e4e568a2069e3b244d90ec",
- "notes": "Stop following everything near me (and any unfollow) now removes those games right away."
+ "versionCode": 18,
+ "versionName": "3.3",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.3/TicketWatch-3.3.apk",
+ "sha256": "1e4728d81a954b049d37fdd30b1cf0012dc3f99e2002832257f536440046f975",
+ "notes": "Tap anything you follow to set where (anywhere, near you, your own distance, or only certain venues like Vikings at U.S. Bank Stadium), a budget and group size for it. Also fixes the budget buttons on a game's screen."
 }
