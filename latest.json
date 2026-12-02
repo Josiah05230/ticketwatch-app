@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "2.9",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.9/TicketWatch-2.9.apk",
- "sha256": "44fd54e696c81b0884d15479ea3f17455dfd3fce0b75018212e3ef5020a310f2",
- "notes": "Your games list now follows your current follows and distance right away: unfollowed artists and far-away events drop off at once."
+ "versionCode": 15,
+ "versionName": "3.0",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.0/TicketWatch-3.0.apk",
+ "sha256": "c2f61863a6aabae18cb76344f50a4f8cc88d9eac54529dd4b8b370ac0c5c188c",
+ "notes": "Search that forgives typos across your games, artists, teams, genres and cities, plus sorting and filters on your games list."
 }
