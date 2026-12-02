@@ -1,7 +1,7 @@
 {
- "versionCode": 18,
- "versionName": "3.3",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.3/TicketWatch-3.3.apk",
- "sha256": "1e4728d81a954b049d37fdd30b1cf0012dc3f99e2002832257f536440046f975",
- "notes": "Tap anything you follow to set where (anywhere, near you, your own distance, or only certain venues like Vikings at U.S. Bank Stadium), a budget and group size for it. Also fixes the budget buttons on a game's screen."
+ "versionCode": 19,
+ "versionName": "3.4",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.4/TicketWatch-3.4.apk",
+ "sha256": "7a9b8db89edc680a15a99326377c17e46c496f203ab77976f32e4bbd355a23c3",
+ "notes": "Updates now pop up when you open the app; tap Later to do it from Settings instead."
 }
