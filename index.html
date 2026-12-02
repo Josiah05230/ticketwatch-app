@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticket Watch</title>
+<meta name="description" content="Follow your teams and get told when the seats you want go up in price or start selling out. Free Android app.">
+<style>
+  :root { --bg: #F6F6F8; --card: #FFFFFF; --ink: #16151C; --dim: #6E6C7A; --line: #E6E5EC; --accent: #4B3FD8; --accent-ink: #fff; --gold: #FFC400; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0F0E14; --card: #1A1922; --ink: #F1F0F5; --dim: #A09DAD; --line: #2B2935; --accent: #8C82FF; --accent-ink: #0F0E14; color-scheme: dark } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; display: grid; gap: 36px; }
+  h1 { font-size: clamp(36px, 8vw, 52px); line-height: 1.05; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+  h2 { font-size: 20px; margin: 0 0 10px; }
+  p { margin: 0; color: var(--dim); max-width: 60ch; }
+  .lede { font-size: 19px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; padding: 14px 22px; border-radius: 14px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; }
+  .ver { color: var(--dim); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border-radius: 14px; padding: 16px; border: 1px solid var(--line); }
+  .card b { display: block; margin-bottom: 4px; }
+  .card p { font-size: 15px; }
+  ol { margin: 0; padding-left: 22px; color: var(--dim); display: grid; gap: 6px; }
+  .ticket { display: inline-block; width: 44px; height: 30px; background: var(--gold); border-radius: 5px; margin-bottom: 14px;
+    -webkit-mask: radial-gradient(circle 6px at 0 50%, transparent 98%, #000) , radial-gradient(circle 6px at 100% 50%, transparent 98%, #000);
+    -webkit-mask-composite: source-in; mask-composite: intersect; }
+  footer { color: var(--dim); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="ticket" aria-hidden="true"></span>
+    <h1>Know when your seats are about to get expensive.</h1>
+  </header>
+  <p class="lede">Ticket Watch follows your teams and artists, watches the exact sections and rows you'd sit in, and tells
+    you when prices start climbing or seats start running out. Free for Android.</p>
+  <div class="cta"><a class="btn" id="dl" href="#">Download for Android</a><span class="ver" id="ver"></span></div>
+
+  <section class="grid">
+    <div class="card"><b>Pick your seats on the map</b><p>Tap sections on a top-down map of the venue, down to the rows. Picks cover every game there.</p></div>
+    <div class="card"><b>See prices by section</b><p>Every listing on the map, shaded cheap to pricey. Tap a section for its rows.</p></div>
+    <div class="card"><b>Alerts that matter</b><p>Prices going up, a section selling out, seats running low, or under your budget.</p></div>
+    <div class="card"><b>Any team or artist</b><p>NFL, NBA, MLB, NHL, college, concerts. Turn watching on or off per game.</p></div>
+  </section>
+
+  <section>
+    <h2>Installing</h2>
+    <ol>
+      <li>Tap Download on your Android phone.</li>
+      <li>Open the file. If Android asks, allow installs from your browser.</li>
+      <li>Open Ticket Watch and follow a team. Updates come through the app itself.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p>No account, no ads, no tracking. Everything you pick and every price it records stays on your phone. The app
+      reads public ticket listings from Gametime to do its job.</p>
+  </section>
+
+  <footer>Ticket Watch is an independent app, not made by or affiliated with Gametime or any team. Prices include fees
+    and can change at any moment; always check before you buy.</footer>
+</main>
+<script>
+  // latest.json is written by android/release.sh: version, APK link, notes
+  fetch("latest.json", { cache: "no-store" }).then(r => r.json()).then(l => {
+    document.getElementById("dl").href = l.url;
+    document.getElementById("ver").textContent = "Version " + l.versionName;
+  }).catch(() => {});
+</script>
+</body>
+</html>
