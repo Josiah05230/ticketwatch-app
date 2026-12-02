@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "2.8",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.8/TicketWatch-2.8.apk",
- "sha256": "3a7d9348378c4fbd2d682f7dffda000aa9c1517f8f476ae9e9347fd750139a2d",
- "notes": "View from your section, section price history, compare the whole tour, add bought games to your calendar, a home-screen widget, and plan seats with friends by link."
+ "versionCode": 14,
+ "versionName": "2.9",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.9/TicketWatch-2.9.apk",
+ "sha256": "44fd54e696c81b0884d15479ea3f17455dfd3fce0b75018212e3ef5020a310f2",
+ "notes": "Your games list now follows your current follows and distance right away: unfollowed artists and far-away events drop off at once."
 }
