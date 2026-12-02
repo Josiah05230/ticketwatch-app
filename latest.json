@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "2.6",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.6/TicketWatch-2.6.apk",
- "sha256": "a32b3e869a0f7230c5260d7172ebf5e4d5f5e7983e09517db1a4233b922f53cf",
- "notes": "Every game shows its city and state (and country outside the US), and how far it is from you."
+ "versionCode": 12,
+ "versionName": "2.7",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.7/TicketWatch-2.7.apk",
+ "sha256": "b233852e9c2436c92cefbb87510329afd25d24e397f55fa2546ff2336036ede2",
+ "notes": "Share games, your seats or a single listing as a picture with the seat map, as text with the buy link, or copy it. The app also checks for updates when you come back to it and once a day."
 }
