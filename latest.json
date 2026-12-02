@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "4.1",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.1/TicketWatch-4.1.apk",
- "sha256": "667a1b4b5df197bb1e1dbc8b11b189f66e45407a77f118759f78b3faeaed25f4",
- "notes": "Alerts your way, per follow and per game: what to hear about (price up, fewer seats, a section running low or selling out, under your price, price drops, buy now, new games) and when (right away, not overnight, once a day). Tap any \"$X in section Y\" to jump to it on the price map, zoomed in and circled. Price map legend reads cheapest to priciest."
+ "versionCode": 27,
+ "versionName": "4.2",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.2/TicketWatch-4.2.apk",
+ "sha256": "14df9c79334d409df729a047eea6162fc134767f2e5c9e76c88ec5a064217cab",
+ "notes": "Alerts made simple: your defaults live in Settings. Save a setup with a name (like Must go) and pick it for any follow or game, or tune one as Custom."
 }
