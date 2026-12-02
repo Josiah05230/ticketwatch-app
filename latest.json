@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "4.0",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.0/TicketWatch-4.0.apk",
- "sha256": "83e36a56b12a13fc088031101bb981e6e157d6df762f419053f0eb3bd65f4120",
- "notes": "Price tiers: give rows in a section their own price (front rows up to $60, the rest $40), see what those seats go for now and lately, copy to all your sections. Seat maps: every section is the one whose number is printed on it (checked on 16 venues, all match), sections the map draws oddly now show up. Section alerts (running low, sold out, back) only for seats within your price."
+ "versionCode": 26,
+ "versionName": "4.1",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.1/TicketWatch-4.1.apk",
+ "sha256": "667a1b4b5df197bb1e1dbc8b11b189f66e45407a77f118759f78b3faeaed25f4",
+ "notes": "Alerts your way, per follow and per game: what to hear about (price up, fewer seats, a section running low or selling out, under your price, price drops, buy now, new games) and when (right away, not overnight, once a day). Tap any \"$X in section Y\" to jump to it on the price map, zoomed in and circled. Price map legend reads cheapest to priciest."
 }
