@@ -1,7 +1,7 @@
 {
- "versionCode": 20,
- "versionName": "3.5",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.5/TicketWatch-3.5.apk",
- "sha256": "045ce8df0ed399a7d85ccc378a4f66e56e850bca5432bda2a4dd120a4189de9a",
- "notes": "Only certain venues now lists every venue on their schedule right away, and nothing disappears until you pick one."
+ "versionCode": 21,
+ "versionName": "3.6",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.6/TicketWatch-3.6.apk",
+ "sha256": "e7e8dd4feb8dc025ea62ca4bffe2c22cd7d6e1069623c3068f4d873465d32fb6",
+ "notes": "Budgets are clearer: each game shows where its budget comes from and how far over or under it is, a follow's budget can reset games that had their own, and you can hide games over budget."
 }
