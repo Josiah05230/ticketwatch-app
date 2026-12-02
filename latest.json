@@ -1,7 +1,7 @@
 {
- "versionCode": 30,
- "versionName": "4.5",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.5/TicketWatch-4.5.apk",
- "sha256": "62a10702688b415942c9e6345d9d654340050f5dbcb70f2a2beb90aba68c1f92",
- "notes": "Follow venues: find an arena, stadium or theater in search (or tap Follow on any game's More tab) to see everything there, and pick which kinds of events you want."
+ "versionCode": 31,
+ "versionName": "4.6",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.6/TicketWatch-4.6.apk",
+ "sha256": "c84734a8c98dadb922c5dac887708a5f9bebb5413202d7bc2c9196d6104b8b2c",
+ "notes": "The stadium map is back on the game screen, right under your price. The long list of section bubbles is gone."
 }
