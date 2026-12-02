@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "2.7",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.7/TicketWatch-2.7.apk",
- "sha256": "b233852e9c2436c92cefbb87510329afd25d24e397f55fa2546ff2336036ede2",
- "notes": "Share games, your seats or a single listing as a picture with the seat map, as text with the buy link, or copy it. The app also checks for updates when you come back to it and once a day."
+ "versionCode": 13,
+ "versionName": "2.8",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v2.8/TicketWatch-2.8.apk",
+ "sha256": "3a7d9348378c4fbd2d682f7dffda000aa9c1517f8f476ae9e9347fd750139a2d",
+ "notes": "View from your section, section price history, compare the whole tour, add bought games to your calendar, a home-screen widget, and plan seats with friends by link."
 }
