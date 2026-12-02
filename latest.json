@@ -1,7 +1,7 @@
 {
- "versionCode": 31,
- "versionName": "4.6",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.6/TicketWatch-4.6.apk",
- "sha256": "c84734a8c98dadb922c5dac887708a5f9bebb5413202d7bc2c9196d6104b8b2c",
- "notes": "The stadium map is back on the game screen, right under your price. The long list of section bubbles is gone."
+ "versionCode": 32,
+ "versionName": "4.7",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v4.7/TicketWatch-4.7.apk",
+ "sha256": "67891ee344900ea72509531ba479a7129d493980812cd178ab1fafc053720ce0",
+ "notes": "Seat maps now come from each venue's real seat list, so sections and rows match exactly. New maps show up the next time you open a game."
 }
