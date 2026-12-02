@@ -1,7 +1,7 @@
 {
- "versionCode": 22,
- "versionName": "3.7",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.7/TicketWatch-3.7.apk",
- "sha256": "5ac3ec6b53838a3fe69d21bd2e877c2c4f43a015e62d0dbc37caf94a963a13f0",
- "notes": "Seat maps now trace real section shapes in more arenas (like Scheels Arena), lettered rows and general admission count as your seats, and events with no seat map get a section list to pick from."
+ "versionCode": 23,
+ "versionName": "3.8",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.8/TicketWatch-3.8.apk",
+ "sha256": "b05a56aad9a030197f1d60f432ce3c796089e6af3eb7bac7ad7dd7e5b30f2e5a",
+ "notes": "Seat maps built by older versions (like Scheels Arena's blobs) are rebuilt with real section shapes. Pick seats per venue from any follow: Following > tap the follow > Seats."
 }
