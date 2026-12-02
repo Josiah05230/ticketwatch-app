@@ -1,7 +1,7 @@
 {
- "versionCode": 21,
- "versionName": "3.6",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.6/TicketWatch-3.6.apk",
- "sha256": "e7e8dd4feb8dc025ea62ca4bffe2c22cd7d6e1069623c3068f4d873465d32fb6",
- "notes": "Budgets are clearer: each game shows where its budget comes from and how far over or under it is, a follow's budget can reset games that had their own, and you can hide games over budget."
+ "versionCode": 22,
+ "versionName": "3.7",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v3.7/TicketWatch-3.7.apk",
+ "sha256": "5ac3ec6b53838a3fe69d21bd2e877c2c4f43a015e62d0dbc37caf94a963a13f0",
+ "notes": "Seat maps now trace real section shapes in more arenas (like Scheels Arena), lettered rows and general admission count as your seats, and events with no seat map get a section list to pick from."
 }
