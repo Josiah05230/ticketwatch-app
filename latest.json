@@ -1,7 +1,7 @@
 {
- "versionCode": 41,
- "versionName": "5.7",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.7/TicketWatch-5.7.apk",
- "sha256": "e48bb30cebaea34268b2ea5e247c8d2cab552daa750e73aecb3753b8b44188c8",
- "notes": "Price history goes back to when you started watching again (older part dashed)"
+ "versionCode": 42,
+ "versionName": "5.8",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.8/TicketWatch-5.8.apk",
+ "sha256": "2cc7ce5aa4d709033d344ca54ef0822092601ebbc5b80c389eccea2be6eba9fc",
+ "notes": "Prices now come from the Ticket Watch PC (faster, kept for every game), with how fresh they are"
 }
