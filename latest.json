@@ -1,7 +1,7 @@
 {
- "versionCode": 35,
- "versionName": "5.1",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.1/TicketWatch-5.1.apk",
- "sha256": "47e4fcf1d6cfc9bf60596534953a8cb13d72bb51dc8f8ac3d257691310a759ef",
- "notes": "Watching, not hunting. On a game, choose whether changes go to all games at that venue or just this game (seats, price, seats together). Venues you haven't set up get seats like yours at your other venue (same sport). Clear seats button, with an are-you-sure."
+ "versionCode": 36,
+ "versionName": "5.2",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.2/TicketWatch-5.2.apk",
+ "sha256": "2bca76b7cc2e8f6d75d0b04c68b21e70d53a4087c342c02f02f88985f1d13360",
+ "notes": "Price history shows all of it, not just since you last changed seats: pick Week, Month or All. Changing your seats redraws the history for the new seats."
 }
