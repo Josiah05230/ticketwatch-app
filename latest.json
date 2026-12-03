@@ -1,7 +1,7 @@
 {
- "versionCode": 38,
- "versionName": "5.4",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.4/TicketWatch-5.4.apk",
- "sha256": "571b0c9e99d197cb59659f1e7b07fb44d3140d0c78111706019714be5d47b946",
- "notes": "Price history goes back to when the phone started watching, even after you change seats. Before prices by row were kept, sections where only some rows are yours show dashed (cheapest in any row there)."
+ "versionCode": 39,
+ "versionName": "5.5",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.5/TicketWatch-5.5.apk",
+ "sha256": "d28da34c789946f4ca309a91baf8c4d3a1f79b55cc982ee79afe93ddc6441cc2",
+ "notes": "Price history for any number of seats: changing how many seats you want keeps the history."
 }
