@@ -1,7 +1,7 @@
 {
- "versionCode": 39,
- "versionName": "5.5",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.5/TicketWatch-5.5.apk",
- "sha256": "d28da34c789946f4ca309a91baf8c4d3a1f79b55cc982ee79afe93ddc6441cc2",
- "notes": "Price history for any number of seats: changing how many seats you want keeps the history."
+ "versionCode": 40,
+ "versionName": "5.6",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.6/TicketWatch-5.6.apk",
+ "sha256": "66f8914934b48fbc54bef656d4349d4f4b9eee0693d201e2d156fb0f55a8d692",
+ "notes": "Price history shows on every game, even ones you aren't watching, and fills in from the PC sooner"
 }
