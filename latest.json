@@ -1,7 +1,7 @@
 {
- "versionCode": 37,
- "versionName": "5.3",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.3/TicketWatch-5.3.apk",
- "sha256": "d512fdf942506c25a13967251b36aae388981bd067313b5ba912d4ccc3118af5",
- "notes": "Set rows per section: tap one of your sections on the map for its own rows (like front 10 here, all rows there) or to take it out. Price charts now also reach back to when the PC first saw a game's tickets."
+ "versionCode": 38,
+ "versionName": "5.4",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.4/TicketWatch-5.4.apk",
+ "sha256": "571b0c9e99d197cb59659f1e7b07fb44d3140d0c78111706019714be5d47b946",
+ "notes": "Price history goes back to when the phone started watching, even after you change seats. Before prices by row were kept, sections where only some rows are yours show dashed (cheapest in any row there)."
 }
