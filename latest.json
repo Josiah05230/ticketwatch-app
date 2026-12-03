@@ -1,7 +1,7 @@
 {
- "versionCode": 34,
- "versionName": "5.0",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.0/TicketWatch-5.0.apk",
- "sha256": "197f06532b817a7da8edad6edcad84fdb699d94bf211c16f5bbe3166f58ca37c",
- "notes": "A new look built around Hunts. Tell it the seats you want, how many and your max price, and it shows every option on the map, cheapest first, says whether to buy now, and only alerts you when it matters. New: Explore for games from what you follow."
+ "versionCode": 35,
+ "versionName": "5.1",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.1/TicketWatch-5.1.apk",
+ "sha256": "47e4fcf1d6cfc9bf60596534953a8cb13d72bb51dc8f8ac3d257691310a759ef",
+ "notes": "Watching, not hunting. On a game, choose whether changes go to all games at that venue or just this game (seats, price, seats together). Venues you haven't set up get seats like yours at your other venue (same sport). Clear seats button, with an are-you-sure."
 }
