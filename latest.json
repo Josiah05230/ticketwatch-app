@@ -1,7 +1,7 @@
 {
- "versionCode": 44,
- "versionName": "5.10",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.10/TicketWatch-5.10.apk",
- "sha256": "db1e320f4639c2e2032dbdfdf74320d9faad084c455443504fc2be9c3e116bb5",
- "notes": "Shows with no tickets listed yet say so, and you can pick your seats before they go on sale."
+ "versionCode": 45,
+ "versionName": "5.11",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.11/TicketWatch-5.11.apk",
+ "sha256": "539dd6e342b11b9299aa012661e726fc6327cc6839de36d8a72c51c06f5080e4",
+ "notes": "Seats picked before tickets go on sale keep matching once they do."
 }
