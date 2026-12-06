@@ -1,7 +1,7 @@
 {
- "versionCode": 43,
- "versionName": "5.9",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.9/TicketWatch-5.9.apk",
- "sha256": "026f6741c861e7702e58ba29a935f3377f1381a50ebc070deaeac12570dc8800",
- "notes": "Price alerts stay quiet when a change is above your max price both before and after."
+ "versionCode": 44,
+ "versionName": "5.10",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.10/TicketWatch-5.10.apk",
+ "sha256": "db1e320f4639c2e2032dbdfdf74320d9faad084c455443504fc2be9c3e116bb5",
+ "notes": "Shows with no tickets listed yet say so, and you can pick your seats before they go on sale."
 }
