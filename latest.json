@@ -1,7 +1,7 @@
 {
- "versionCode": 46,
- "versionName": "5.12",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v5.12/TicketWatch-5.12.apk",
- "sha256": "050b95a0dba35ef0c2d0a732485c795509a2c624c381caa1b8cc7b18e4922105",
- "notes": "Away games show again for teams set to Anywhere."
+ "versionCode": 47,
+ "versionName": "6.0",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.0/TicketWatch-6.0.apk",
+ "sha256": "cdc64d0d459d7fd0d24f3be1e617b46614183c838ec12076bedfd550daa8e0f3",
+ "notes": "Trips: watch flights and a hotel together (plus a game if you like) for flexible dates, with the cheapest option for each number of days off, buy-or-wait, and alerts"
 }
