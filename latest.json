@@ -1,7 +1,7 @@
 {
- "versionCode": 47,
- "versionName": "6.0",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.0/TicketWatch-6.0.apk",
- "sha256": "cdc64d0d459d7fd0d24f3be1e617b46614183c838ec12076bedfd550daa8e0f3",
- "notes": "Trips: watch flights and a hotel together (plus a game if you like) for flexible dates, with the cheapest option for each number of days off, buy-or-wait, and alerts"
+ "versionCode": 48,
+ "versionName": "6.1",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.1/TicketWatch-6.1.apk",
+ "sha256": "15677fadd9bcc877c905991f0529107837ae9a828c6a7138467760eb8af8e038",
+ "notes": "Trips: destination ideas and your own lists, stays (rentals, brands, amenities), your days off and holidays, plan trips with an AI assistant. Games you have tickets for show first. Game screens and seat maps load much faster; maps update only when a stadium's map changes. Fixed opening a game sometimes not loading the map."
 }
