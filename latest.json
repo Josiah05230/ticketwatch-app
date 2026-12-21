@@ -1,7 +1,7 @@
 {
- "versionCode": 50,
- "versionName": "6.1.2",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.1.2/TicketWatch-6.1.2.apk",
- "sha256": "f865aef2dc84c77f44865eae93ccb54cf584ee75ffc8f546fbd05e61e2adcfa7",
- "notes": "The price chart now updates when you change your seats. Before, it lagged one change behind."
+ "versionCode": 51,
+ "versionName": "6.1.3",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.1.3/TicketWatch-6.1.3.apk",
+ "sha256": "9ba8a55be11d234029a5f77ffbcf68a08f33c59919a7584076f8191e455d1b5a",
+ "notes": "The Seats / Up to / Rows / Where bar now also shows on games you marked as bought."
 }
