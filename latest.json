@@ -1,7 +1,7 @@
 {
- "versionCode": 51,
- "versionName": "6.1.3",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.1.3/TicketWatch-6.1.3.apk",
- "sha256": "9ba8a55be11d234029a5f77ffbcf68a08f33c59919a7584076f8191e455d1b5a",
- "notes": "The Seats / Up to / Rows / Where bar now also shows on games you marked as bought."
+ "versionCode": 53,
+ "versionName": "6.3.0",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.3.0/TicketWatch-6.3.0.apk",
+ "sha256": "1e1b4be93d3749bafbbcd2cce685eb8bd22ecbb169b0d07a64382e03ce83931a",
+ "notes": "Gold mine alerts. Tap any amount to type it, custom check interval and miles, typed row ranges, exact trip dates."
 }
