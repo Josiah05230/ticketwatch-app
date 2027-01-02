@@ -1,7 +1,7 @@
 {
- "versionCode": 54,
- "versionName": "6.4.0",
- "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.4.0/TicketWatch-6.4.0.apk",
- "sha256": "65fc678ec55fc2c2ce45fd73e9d32a3fa458861cf4fa8998f82e5815c61dcce8",
- "notes": "Swipe a game for quick actions (watch, got tickets, hide, unfollow), colored icons by event type, green for events you hold tickets for, sort and filter on game lists, compact Following row"
+ "versionCode": 55,
+ "versionName": "6.4.1",
+ "url": "https://github.com/Josiah05230/ticketwatch-app/releases/download/v6.4.1/TicketWatch-6.4.1.apk",
+ "sha256": "4b855881cc07d8a872678466d18898753f9b065a037b8fd22a63f2a4c3dcdf1a",
+ "notes": "Trips now know how far ahead airlines sell flights (measured per route) and say when your dates will open."
 }
